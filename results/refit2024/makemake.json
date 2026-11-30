@@ -1,0 +1,19 @@
+{
+  "body": "makemake",
+  "model": "M1-refit-2024",
+  "v4_config": "quad-open",
+  "k": 2,
+  "quadratic_trend": true,
+  "flops_per_point": 317,
+  "b1_refit_2024": {
+    "test_median": 0.0008011622502038744,
+    "test_p95": 0.0008072331759583078
+  },
+  "m1_refit_2024": {
+    "test_median": 5.8619687285051566e-05,
+    "test_p95": 8.825994476070933e-05
+  },
+  "t1_reinit_2025": 4.430516979695266e-09,
+  "m1_vs_t1": 7.558069967434097e-05,
+  "b1_vs_t1": 5.530112007359081e-06
+}

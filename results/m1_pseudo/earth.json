@@ -1,0 +1,49 @@
+{
+  "body": "earth",
+  "model": "M1",
+  "version": "v7-pseudo-test",
+  "chosen_config": "lin-edge",
+  "chosen_k": 8,
+  "quadratic_trend": false,
+  "flops_per_point": 854,
+  "windows": {
+    "train": {
+      "n": 306816,
+      "median": 1.780947002535352e-05,
+      "p95": 3.417387734227196e-05,
+      "max": 5.2393276458842795e-05
+    },
+    "val": {
+      "n": 43824,
+      "median": 4.451563891896936e-05,
+      "p95": 7.326893639138068e-05,
+      "max": 8.23399434483694e-05
+    },
+    "test": {
+      "n": 43824,
+      "median": 5.290577145111548e-05,
+      "p95": 7.526937617258111e-05,
+      "max": 8.297921508600762e-05
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.0053487647885539,
+      "test_p95": 0.005701717954800162,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 6.003988103717684e-05,
+      "test_p95": 8.407976941360277e-05,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 1.1348455828236663,
+    "h1_passes": true,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 854
+  }
+}

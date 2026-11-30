@@ -1,0 +1,49 @@
+{
+  "body": "venus",
+  "model": "M1",
+  "version": "v7-pseudo-test",
+  "chosen_config": "lin-edge",
+  "chosen_k": 6,
+  "quadratic_trend": false,
+  "flops_per_point": 674,
+  "windows": {
+    "train": {
+      "n": 306816,
+      "median": 2.3657223366272236e-05,
+      "p95": 4.3972143020709945e-05,
+      "max": 5.3724341120699676e-05
+    },
+    "val": {
+      "n": 43824,
+      "median": 4.313555189074688e-05,
+      "p95": 5.8409199146209874e-05,
+      "max": 6.914566588081735e-05
+    },
+    "test": {
+      "n": 43824,
+      "median": 5.043719904925889e-05,
+      "p95": 7.296133509136206e-05,
+      "max": 8.04745267542446e-05
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.0013189284944108094,
+      "test_p95": 0.001454579584010219,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 7.286807502324503e-05,
+      "test_p95": 0.00011067535389836304,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 1.4447288191415881,
+    "h1_passes": true,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 674
+  }
+}

@@ -1,0 +1,17 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+earth,1,4174.222,2.39565586e-04,jupiter+neptune,4041.63,0.0328,good
+earth,2,1452.906,6.88275731e-04,3xjupiter,1444.20,0.0060,clean
+earth,3,973.985,1.02670965e-03,mars-jupiter,816.43,0.1930,combination
+earth,4,439.759,2.27397175e-03,2x(mars-jupiter),408.22,0.0773,coarse
+earth,5,358.278,2.79112921e-03,earth+uranus,360.96,0.0074,clean
+earth,6,372.487,2.68465561e-03,earth-uranus,369.66,0.0077,clean
+earth,7,224.766,4.44907517e-03,venus,224.70,0.0003,clean
+earth,8,190.977,5.23621924e-03,2x(earth-saturn),189.05,0.0102,good
+earth,9,487.896,2.04961668e-03,venus-earth,583.92,0.1645,combination
+earth,10,399.053,2.50593208e-03,earth-jupiter,398.88,0.0004,clean
+earth,11,2228.610,4.48710145e-04,2xjupiter,2166.29,0.0288,good
+earth,12,337.149,2.96605011e-03,earth+jupiter,336.86,0.0009,clean
+earth,13,162.231,6.16406055e-03,2x(venus-mars),166.96,0.0283,good
+earth,14,291.871,3.42616814e-03,2x(venus-earth),291.96,0.0003,clean
+earth,15,199.073,5.02327205e-03,2x(earth-jupiter),199.44,0.0018,clean
+earth,16,129.036,7.74975657e-03,3xearth,121.75,0.0598,coarse

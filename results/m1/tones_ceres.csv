@@ -1,0 +1,5 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+ceres,1,8218.000,1.21684107e-04,2x(saturn-uranus),8283.90,0.0080,clean
+ceres,2,2120.774,4.71525915e-04,2xjupiter,2166.29,0.0210,good
+ceres,3,1391.407,7.18696758e-04,3xjupiter,1444.20,0.0366,good
+ceres,4,760.046,1.31570941e-03,earth-mars,779.93,0.0255,good

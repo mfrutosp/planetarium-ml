@@ -1,0 +1,22 @@
+{
+  "Mercury": {
+    "measured_as_per_century": 42.99792551118573,
+    "analytic_as_per_century": 42.98071843798521,
+    "ratio": 1.0004003440106601
+  },
+  "Venus": {
+    "measured_as_per_century": 8.731018900641624,
+    "analytic_as_per_century": 8.624592619894852,
+    "ratio": 1.0123398617693864
+  },
+  "Earth": {
+    "measured_as_per_century": 3.858046525863734,
+    "analytic_as_per_century": 3.838699690021203,
+    "ratio": 1.0050399451389291
+  },
+  "Mars": {
+    "measured_as_per_century": 1.35219078448972,
+    "analytic_as_per_century": 1.3509347730336303,
+    "ratio": 1.00092973508504
+  }
+}

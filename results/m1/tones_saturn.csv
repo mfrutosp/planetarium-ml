@@ -1,0 +1,5 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+saturn,1,8218.000,1.21684107e-04,2x(saturn-uranus),8283.90,0.0080,clean
+saturn,2,4382.933,2.28157701e-04,jupiter,4332.59,0.0116,good
+saturn,3,2209.882,4.52512773e-04,2xjupiter,2166.29,0.0201,good
+saturn,4,1295.448,7.71933555e-04,3xjupiter,1444.20,0.1030,combination

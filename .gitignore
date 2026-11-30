@@ -224,3 +224,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Not part of the paper: local backup of a dt=30 T1 variant
+results/t1_dt30_backup/

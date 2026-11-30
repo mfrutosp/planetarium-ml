@@ -1,0 +1,49 @@
+{
+  "body": "haumea",
+  "model": "M1",
+  "version": "v7-pseudo-test",
+  "chosen_config": "quad-open",
+  "chosen_k": 2,
+  "quadratic_trend": true,
+  "flops_per_point": 317,
+  "windows": {
+    "train": {
+      "n": 306816,
+      "median": 1.5061047844557902e-05,
+      "p95": 2.2030537649599006e-05,
+      "max": 3.862615444968263e-05
+    },
+    "val": {
+      "n": 43824,
+      "median": 0.00011220730861482233,
+      "p95": 0.00016928082657117642,
+      "max": 0.00017404598616488112
+    },
+    "test": {
+      "n": 43824,
+      "median": 0.0001904068822504669,
+      "p95": 0.00019556681113095105,
+      "max": 0.00019558646945748572
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.002105393763231355,
+      "test_p95": 0.0022764218847060955,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 0.0005888070446117323,
+      "test_p95": 0.0006169811701077948,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 3.0923621964315235,
+    "h1_passes": true,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 317
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "body": "pallas",
+  "model": "M1",
+  "version": "v7-pseudo-test",
+  "chosen_config": "lin-edge",
+  "chosen_k": 48,
+  "quadratic_trend": false,
+  "flops_per_point": 4454,
+  "windows": {
+    "train": {
+      "n": 306816,
+      "median": 0.0017861254656381265,
+      "p95": 0.0039976835577561496,
+      "max": 0.007004925540556685
+    },
+    "val": {
+      "n": 43824,
+      "median": 0.002174363415588157,
+      "p95": 0.005522844086198067,
+      "max": 0.005729840300771764
+    },
+    "test": {
+      "n": 43824,
+      "median": 0.006181794069735231,
+      "p95": 0.00715131819803359,
+      "max": 0.007575755761785191
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.0709924062829046,
+      "test_p95": 0.12989380795896366,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 0.003508374914876607,
+      "test_p95": 0.005672079338779169,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 0.567533449885184,
+    "h1_passes": false,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 4454
+  }
+}

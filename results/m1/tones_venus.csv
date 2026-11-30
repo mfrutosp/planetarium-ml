@@ -1,0 +1,5 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+venus,1,973.985,1.02670965e-03,mars-jupiter,816.43,0.1930,combination
+venus,2,1452.906,6.88275731e-04,3xjupiter,1444.20,0.0060,clean
+venus,3,126.980,7.87524331e-03,3xearth,121.75,0.0429,good
+venus,4,365.244,2.73789241e-03,earth,365.26,0.0000,clean

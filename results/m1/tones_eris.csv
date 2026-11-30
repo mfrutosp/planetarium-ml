@@ -1,0 +1,9 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+eris,1,4311.082,2.31960329e-04,jupiter,4332.59,0.0050,clean
+eris,2,8218.000,1.21684107e-04,2x(saturn-uranus),8283.90,0.0080,clean
+eris,3,2247.658,4.44907517e-04,2x(jupiter-neptune),2334.35,0.0371,good
+eris,4,2683.429,3.72657578e-04,2x(jupiter-uranus),2522.41,0.0638,coarse
+eris,5,1633.391,6.12223164e-04,3xjupiter,1444.20,0.1310,combination
+eris,6,1485.740,6.73065218e-04,3xjupiter,1444.20,0.0288,good
+eris,7,1369.667,7.30104643e-04,3xjupiter,1444.20,0.0516,coarse
+eris,8,1258.258,7.94749325e-04,3xjupiter,1444.20,0.1287,combination

@@ -1,0 +1,3 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+pallas,1,2087.111,4.79131172e-04,2xjupiter,2166.29,0.0366,good
+pallas,2,8218.000,1.21684107e-04,2x(saturn-uranus),8283.90,0.0080,clean

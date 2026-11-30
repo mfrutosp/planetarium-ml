@@ -1,0 +1,9 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+mars,1,4457.220,2.24355073e-04,jupiter,4332.59,0.0288,good
+mars,2,2138.016,4.67723287e-04,2xjupiter,2166.29,0.0131,good
+mars,3,1003.725,9.96288627e-04,mars-jupiter,816.43,0.2294,combination
+mars,4,782.667,1.27768313e-03,earth-mars,779.93,0.0035,clean
+mars,5,371.435,2.69226087e-03,earth-uranus,369.66,0.0048,clean
+mars,6,611.572,1.63513019e-03,mars+jupiter,592.96,0.0314,good
+mars,7,408.983,2.44509003e-03,2x(mars-jupiter),408.22,0.0019,clean
+mars,8,256.062,3.90529931e-03,earth+mars,238.47,0.0738,coarse

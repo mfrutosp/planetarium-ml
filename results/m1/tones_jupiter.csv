@@ -1,0 +1,7 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+jupiter,1,4382.933,2.28157701e-04,jupiter,4332.59,0.0116,good
+jupiter,2,8218.000,1.21684107e-04,2x(saturn-uranus),8283.90,0.0080,clean
+jupiter,3,1905.623,5.24762712e-04,2xjupiter,2166.29,0.1203,combination
+jupiter,4,2480.906,4.03078605e-04,2x(jupiter-uranus),2522.41,0.0165,good
+jupiter,5,1413.849,7.07288873e-04,3xjupiter,1444.20,0.0210,good
+jupiter,6,1073.371,9.31643945e-04,3xjupiter,1444.20,0.2568,combination

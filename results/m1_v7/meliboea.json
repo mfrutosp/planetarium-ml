@@ -1,0 +1,49 @@
+{
+  "body": "meliboea",
+  "model": "M1",
+  "version": "v7",
+  "chosen_config": "lin-edge",
+  "chosen_k": 8,
+  "quadratic_trend": false,
+  "flops_per_point": 854,
+  "windows": {
+    "train": {
+      "n": 394464,
+      "median": 0.00912130051745531,
+      "p95": 0.01944340582475895,
+      "max": 0.04222161115800961
+    },
+    "val": {
+      "n": 43848,
+      "median": 0.03970235631625355,
+      "p95": 0.11410245963588496,
+      "max": 0.11512916157103543
+    },
+    "test": {
+      "n": 16753,
+      "median": 0.06679034080893738,
+      "p95": 0.09749056975059651,
+      "max": 0.10119490990112444
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.02404477879740781,
+      "test_p95": 0.06263024506494136,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 0.07356644996062911,
+      "test_p95": 0.11341782854690713,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B0",
+    "improvement_vs_best_analytic": 0.36000383447946593,
+    "h1_passes": false,
+    "h1_ties": false,
+    "h3_passes": false,
+    "flops": 854
+  }
+}

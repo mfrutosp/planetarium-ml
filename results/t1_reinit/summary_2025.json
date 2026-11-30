@@ -1,0 +1,11 @@
+{
+  "epoch": "2025-01-01",
+  "span_days": 698.0,
+  "mean_adaptive_dt_days": 0.6399999999999999,
+  "steps_estimated_total": 1090.6250000000002,
+  "steps_per_epoch_daily": 1.5625000000000002,
+  "flops_per_step_declared": 61200,
+  "flops_full_span": 66746250.000000015,
+  "flops_per_body_epoch_daily": 5976.562500000001,
+  "note": "declared theoretical count; steps from mean adaptive step (ias15), same convention as results/t1/summary.json"
+}

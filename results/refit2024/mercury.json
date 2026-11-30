@@ -1,0 +1,19 @@
+{
+  "body": "mercury",
+  "model": "M1-refit-2024",
+  "v4_config": "lin-edge",
+  "k": 48,
+  "quadratic_trend": false,
+  "flops_per_point": 4454,
+  "b1_refit_2024": {
+    "test_median": 2.9979562779390454e-05,
+    "test_p95": 7.23552033720919e-05
+  },
+  "m1_refit_2024": {
+    "test_median": 1.7132008470795884e-05,
+    "test_p95": 3.559521559485305e-05
+  },
+  "t1_reinit_2025": 2.402147721976995e-06,
+  "m1_vs_t1": 0.1402140167086551,
+  "b1_vs_t1": 0.08012617594371187
+}

@@ -1,0 +1,3 @@
+body,rank,detected_period_d,detected_freq_cpd,best_match,match_period_d,rel_err,class
+vesta,1,1444.923,6.92078359e-04,3xjupiter,1444.20,0.0005,clean
+vesta,2,1234.629,8.09959838e-04,3xjupiter,1444.20,0.1451,combination

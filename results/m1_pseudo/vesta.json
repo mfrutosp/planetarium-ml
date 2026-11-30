@@ -1,0 +1,49 @@
+{
+  "body": "vesta",
+  "model": "M1",
+  "version": "v7-pseudo-test",
+  "chosen_config": "quad-clean",
+  "chosen_k": 2,
+  "quadratic_trend": true,
+  "flops_per_point": 317,
+  "windows": {
+    "train": {
+      "n": 306816,
+      "median": 0.0005727242968201914,
+      "p95": 0.0015154107694247004,
+      "max": 0.0037353613223698357
+    },
+    "val": {
+      "n": 43824,
+      "median": 0.0016085841130886241,
+      "p95": 0.009304279814129257,
+      "max": 0.009469314923529863
+    },
+    "test": {
+      "n": 43824,
+      "median": 0.004475178689443901,
+      "p95": 0.01011264191741112,
+      "max": 0.010257571371710496
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.015482850832478419,
+      "test_p95": 0.022404654114893254,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 0.0056179559721120445,
+      "test_p95": 0.010506349396671097,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 1.2553590285375058,
+    "h1_passes": true,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 317
+  }
+}

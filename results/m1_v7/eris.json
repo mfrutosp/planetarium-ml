@@ -1,0 +1,49 @@
+{
+  "body": "eris",
+  "model": "M1",
+  "version": "v7",
+  "chosen_config": "quad-open",
+  "chosen_k": 12,
+  "quadratic_trend": true,
+  "flops_per_point": 1217,
+  "windows": {
+    "train": {
+      "n": 394464,
+      "median": 5.5390520240338615e-06,
+      "p95": 9.812941762241037e-06,
+      "max": 2.0741020180119173e-05
+    },
+    "val": {
+      "n": 43848,
+      "median": 4.8685298846142384e-05,
+      "p95": 9.698483282390641e-05,
+      "max": 0.00010186377963790931
+    },
+    "test": {
+      "n": 16753,
+      "median": 0.00012255788249345895,
+      "p95": 0.00014482186811271808,
+      "max": 0.0001474915168054859
+    }
+  },
+  "baseline_comparison": {
+    "B0": {
+      "test_median": 0.0012890975942107382,
+      "test_p95": 0.0013168905991734336,
+      "flops": 110
+    },
+    "B1": {
+      "test_median": 0.00011685868763584717,
+      "test_p95": 0.000144111288998739,
+      "flops": 122
+    }
+  },
+  "verdict": {
+    "best_analytic": "B1",
+    "improvement_vs_best_analytic": 0.9534979330446905,
+    "h1_passes": false,
+    "h1_ties": false,
+    "h3_passes": true,
+    "flops": 1217
+  }
+}
